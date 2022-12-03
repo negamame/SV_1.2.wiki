@@ -1,8 +1,8 @@
 ## 目次
-- [各部名称](https://github.com/negamame/SV_1.1/wiki#各部名称)
-- [使い方](https://github.com/negamame/SV_1.1/wiki#使い方)
-- [注意事項](https://github.com/negamame/SV_1.1/wiki#注意事項)
-- [自動化機能](https://github.com/negamame/SV_1.1/wiki#自動化機能)
+- [各部名称](https://github.com/negamame/SV_1.2/wiki#各部名称)
+- [使い方](https://github.com/negamame/SV_1.2/wiki#使い方)
+- [注意事項](https://github.com/negamame/SV_1.2/wiki#注意事項)
+- [自動化機能](https://github.com/negamame/SV_1.2/wiki#自動化機能)
 - [[お問い合わせ]]
 ## 各部名称
 
